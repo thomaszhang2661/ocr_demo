@@ -97,7 +97,7 @@ GET /health
    ```bash
    # Generate training data and train model
    python train.py --num_samples 1000 --epochs 10
-   
+
    # Or train with custom parameters
    python train.py --num_samples 2000 --epochs 20 --batch_size 64
    ```
@@ -133,7 +133,7 @@ GET /health
 This project implements a **CRNN (Convolutional Recurrent Neural Network)** for text recognition:
 
 - **CNN Backbone**: VGG16 for feature extraction
-- **RNN**: Bidirectional GRU for sequence modeling  
+- **RNN**: Bidirectional GRU for sequence modeling
 - **CTC Loss**: Connectionist Temporal Classification for end-to-end training
 - **Character Set**: 62 characters (0-9, A-Z, a-z)
 
